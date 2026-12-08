@@ -9,6 +9,6 @@ spec:
     mediaType: application/vnd.cncf.helm.chart.content.v1.tar+gzip
     operation: copy
   ref:
-    tag: 0.98.1
-    digest: sha256:686f866acd3e4edcb45721c904ab112bd410fd94fef697849928a1b8f254d07c
+    tag: 0.100.1
+    digest: sha256:671e8ae709184d2046bb261de9d0c5ed458062b826c044f4771cfd5a3661179c
   url: oci://ghcr.io/victoriametrics/helm-charts/victoria-metrics-k8s-stack
