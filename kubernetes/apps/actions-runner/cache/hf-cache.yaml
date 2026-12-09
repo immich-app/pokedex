@@ -20,7 +20,7 @@ spec:
           main:
             image:
               repository: docker.io/xiahan2019/olah
-              tag: 0.5.4@sha256:802ec30637bc37c2766e39d66a6c57e2ba1c97eb6fc2db14c459f7b174372baf
+              tag: 0.5.6@sha256:938ed54a1e18e0ebaab5222a942bd654a668d51c6d7c640e6c57f42698e38201
             args:
               - --host=0.0.0.0
               - --mirror-netloc=hf-cache.actions-cache.svc.cluster.local:8090
