@@ -24,7 +24,7 @@ labels:
 ---
 apiVersion: v1alpha1
 kind: KubeAPIServerConfig
-image: registry.k8s.io/kube-apiserver:v1.37.2@sha256:3e563afb5cb5b72a10bac7012698dd09f5a42bde7d22de8d7d3c12e654df86b4
+image: registry.k8s.io/kube-apiserver:v1.38.0@sha256:4939fc987833b4e0d2fd6b77252045271a5f119a47bd29d5d0021d6073e4fb6e
 ---
 apiVersion: v1alpha1
 kind: KubeAuthenticationConfig
@@ -76,20 +76,20 @@ configuration:
 ---
 apiVersion: v1alpha1
 kind: KubeControllerManagerConfig
-image: registry.k8s.io/kube-controller-manager:v1.37.2@sha256:28e62daf706ed815a8bd1dd27b03294ba09421b2e1674e9a83bbac38e24ceb0c
+image: registry.k8s.io/kube-controller-manager:v1.38.0@sha256:629cc70de3627e001248ac0d6743381d34ac301877d910e1cd2a80b518bd1847
 extraArgs:
   bind-address: 0.0.0.0
 ---
 apiVersion: v1alpha1
 kind: KubeSchedulerConfig
-image: registry.k8s.io/kube-scheduler:v1.37.2@sha256:028c847fc321b8a7f9787f7b1c0840f832d6b68439be2e5c09279ffb14203d6b
+image: registry.k8s.io/kube-scheduler:v1.38.0@sha256:67955215c91b7dd24263ad16bdf42c49df3920fd6985a0b7547ce125cc2e98d3
 extraArgs:
   bind-address: 0.0.0.0
 ---
 apiVersion: v1alpha1
 kind: KubeProxyConfig
 enabled: false
-image: registry.k8s.io/kube-proxy:v1.37.2@sha256:b2e075697d7ab4f0878775dff9e5dccf818b67644437175210ce72fc1ec70551
+image: registry.k8s.io/kube-proxy:v1.38.0@sha256:7698f808fec0d57c4de4ae98ba971f2601d440a9085345bea0f65cde585591ac
 ---
 apiVersion: v1alpha1
 kind: UdevRulesConfig
