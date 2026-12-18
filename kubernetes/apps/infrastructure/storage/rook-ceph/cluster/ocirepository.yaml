@@ -9,6 +9,6 @@ spec:
     mediaType: application/vnd.cncf.helm.chart.content.v1.tar+gzip
     operation: copy
   ref:
-    tag: 1.21.2
-    digest: sha256:f5f666c77cfb5bdd45b2d3cebad7b44dc4b3e01bf4b162cd3abf53fe9aaf2447
+    tag: 1.21.5
+    digest: sha256:e16aa01230259f696c745a376fe863f7d06cb8ae8116754784db874224bb86ba
   url: oci://ghcr.io/rook/rook-ceph-cluster
