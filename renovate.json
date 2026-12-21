@@ -41,6 +41,7 @@
       "group": {
         "commitMessageTopic": "{{{groupName}}} group",
       },
+      "separateMinorPatch": true,
     },
     {
       "description": "Talos Group",
