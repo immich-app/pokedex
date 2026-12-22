@@ -1,7 +1,7 @@
 [tools]
 talosctl = "1.14.6"
 yq = "4.54.3"
-kubectl = "1.37.2"
+kubectl = "1.37.4"
 helmfile = "1.9.0"
 helm = "4.3.3"
 usage = "7.6.0"
