@@ -1,5 +1,5 @@
 [tools]
-talosctl = "1.14.6"
+talosctl = "1.15.0"
 yq = "4.54.3"
 kubectl = "1.37.2"
 helmfile = "1.9.0"
