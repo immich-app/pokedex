@@ -9,6 +9,6 @@ spec:
     mediaType: application/vnd.cncf.helm.chart.content.v1.tar+gzip
     operation: copy
   ref:
-    tag: 1.0.1
-    digest: sha256:3435d7adebcda6489f6ee7df29c0bf7a239772f9f1256ebeca3b40432d619385
+    tag: 1.1.0
+    digest: sha256:d8094b5ce918c1dd8454ad2413c2a316c88e3df9aa88131d8445b904cdaced90
   url: oci://ghcr.io/home-operations/charts-mirror/k8s-gpu-dra-driver
